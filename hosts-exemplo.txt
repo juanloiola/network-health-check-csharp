@@ -1,0 +1,4 @@
+# Um host por linha; porta é opcional (host:porta)
+8.8.8.8
+1.1.1.1:53
+exemplo.com:443
