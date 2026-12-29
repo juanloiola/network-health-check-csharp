@@ -9,10 +9,9 @@ resolve? O host responde? A porta está aberta? Aqui isso vira um comando só.
 
 ## Como executar
 
-Requer .NET SDK 6+.
+Requer .NET SDK 8.
 
 ```bash
-dotnet new console -o . --force   # apenas na primeira vez, se não houver .csproj
 dotnet run -- hosts-exemplo.txt
 ```
 
