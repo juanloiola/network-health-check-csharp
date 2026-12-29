@@ -1,5 +1,7 @@
 # Network Health Check (C#)
 
+[![CI](https://github.com/juanloiola/network-health-check-csharp/actions/workflows/ci.yml/badge.svg)](https://github.com/juanloiola/network-health-check-csharp/actions/workflows/ci.yml)
+
 Projeto de estudo: ferramenta de linha de comando que verifica uma lista de
 hosts — resolução DNS, ping e porta TCP aberta — e salva o resultado em
 `resultado.csv`.
